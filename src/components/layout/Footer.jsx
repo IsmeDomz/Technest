@@ -12,6 +12,7 @@ const socialLinks = [
   { label: 'Twitch', href: 'https://www.twitch.tv/ryn_pz', Icon: FiTwitch },
 ];
 
+
 function SocialLinks() {
   return (
     <div className="mt-4 flex gap-3 text-gray-500 dark:text-gray-400">
