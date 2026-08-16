@@ -39,7 +39,7 @@ import ManageUsers from './pages/admin/ManageUsers';
 function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/Technest">
         <AuthProvider>
           <CartProvider>
             <WishlistProvider>
